@@ -20,6 +20,8 @@ sites:
     url: https://account.grapeslabs.net/healthz
   - name: Analytics
     url: https://analytics.grapeslabs.net/healthz
+  - name: Billing
+    url: https://billing.grapeslabs.net/healthz
   - name: Boardy
     url: https://boardy.grapeslabs.net/api/health
   - name: Bootcamp
