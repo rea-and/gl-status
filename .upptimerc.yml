@@ -1,0 +1,72 @@
+# Grapes Labs status page: https://status.grapeslabs.net
+#
+# This repository is public on purpose (public repositories get unmetered Actions minutes and free Pages) and
+# holds only what the world can already see: the prod addresses below and their up/down history. No secrets
+# are used: Upptime falls back to the workflow's own token. Staging is not listed (system-check.sh covers it).
+#
+# The rules and the plan live in gl-kb (docs/14-observability.md). Keep this list in step with gl-routes:
+#   - one health check per prod app: the HEALTH path of its grapes.conf on the address of its prod route
+#   - one page check for each app that has SEARCH=index (a health check cannot see a broken route or page)
+# system-check.sh reports an app that is missing here.
+owner: rea-and
+repo: gl-status
+
+assignees:
+  - rea-and
+
+sites:
+  # --- health endpoints, one per prod app --------------------------------------------------------
+  - name: Account
+    url: https://account.grapeslabs.net/healthz
+  - name: Analytics
+    url: https://analytics.grapeslabs.net/healthz
+  - name: Boardy
+    url: https://boardy.grapeslabs.net/api/health
+  - name: Bootcamp
+    url: https://bootcamp.grapeslabs.net/healthz
+  - name: Comms
+    url: https://comms.grapeslabs.net/healthz
+  - name: Dashboard
+    url: https://dashboard.grapeslabs.net/healthz
+  - name: Frontpage
+    url: https://grapeslabs.net/healthz
+  - name: Help Center
+    url: https://helpcenter.grapeslabs.net/healthz
+  - name: Ignite
+    url: https://ignite.grapeslabs.net/api/health
+  - name: Keepsake
+    url: https://keepsake.grapeslabs.net/api/health
+  - name: Lantern
+    url: https://lantern.grapeslabs.net/healthz
+  - name: Morpheus
+    url: https://morpheus.grapeslabs.net/healthz
+  - name: Privacy
+    url: https://grapeslabs.net/privacy/healthz
+  - name: User
+    url: https://user.grapeslabs.net/healthz
+  # --- landing pages of the apps people open in a browser (SEARCH=index) -------------------------
+  - name: Boardy site
+    url: https://boardy.grapeslabs.net/
+  - name: Bootcamp site
+    url: https://bootcamp.grapeslabs.net/
+  - name: Help Center site
+    url: https://helpcenter.grapeslabs.net/
+  - name: Ignite site
+    url: https://ignite.grapeslabs.net/
+  - name: Lantern site
+    url: https://lantern.grapeslabs.net/
+  - name: Home page
+    url: https://grapeslabs.net/
+  - name: Privacy policy page
+    url: https://grapeslabs.net/privacy/
+
+status-website:
+  cname: status.grapeslabs.net
+  name: Grapes Labs status
+  introTitle: "**Grapes Labs** status"
+  introMessage: Whether the Grapes Labs apps are up, how fast they answer, and what happened when they were not. Checked every 5 minutes from outside our servers.
+  navbar:
+    - title: Status
+      href: /
+    - title: Grapes Labs
+      href: https://grapeslabs.net
