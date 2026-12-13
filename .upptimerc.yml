@@ -3,9 +3,11 @@
 # This repository is public on purpose (public repositories get unmetered Actions minutes and free Pages) and
 # holds only what the world can already see: the prod addresses below and their up/down history. No secrets
 # are used: Upptime falls back to the workflow's own token. Staging is not listed (system-check.sh covers it).
+# Only apps people use themselves are listed. The others are checked privately (gl-bootstrap
+# config/grafana/private-checks.txt).
 #
 # The rules and the plan live in gl-kb (docs/14-observability.md). Keep this list in step with gl-routes:
-#   - one health check per prod app: the HEALTH path of its grapes.conf on the address of its prod route
+#   - one health check per prod app listed here: the HEALTH path of its grapes.conf on the address of its prod route
 #   - one page check for each app that has SEARCH=index (a health check cannot see a broken route or page)
 # system-check.sh reports an app that is missing here.
 owner: rea-and
@@ -15,21 +17,13 @@ assignees:
   - rea-and
 
 sites:
-  # --- health endpoints, one per prod app --------------------------------------------------------
+  # --- health endpoints, one per prod app that people use ----------------------------------------
   - name: Account
     url: https://account.grapeslabs.net/healthz
-  - name: Analytics
-    url: https://analytics.grapeslabs.net/healthz
-  - name: Billing
-    url: https://billing.grapeslabs.net/healthz
   - name: Boardy
     url: https://boardy.grapeslabs.net/api/health
   - name: Bootcamp
     url: https://bootcamp.grapeslabs.net/healthz
-  - name: Comms
-    url: https://comms.grapeslabs.net/healthz
-  - name: Dashboard
-    url: https://dashboard.grapeslabs.net/healthz
   - name: Frontpage
     url: https://grapeslabs.net/healthz
   - name: Help Center
@@ -40,12 +34,8 @@ sites:
     url: https://keepsake.grapeslabs.net/api/health
   - name: Lantern
     url: https://lantern.grapeslabs.net/healthz
-  - name: Morpheus
-    url: https://morpheus.grapeslabs.net/healthz
   - name: Privacy
     url: https://grapeslabs.net/privacy/healthz
-  - name: User
-    url: https://user.grapeslabs.net/healthz
   # --- landing pages of the apps people open in a browser (SEARCH=index) -------------------------
   - name: Boardy site
     url: https://boardy.grapeslabs.net/
