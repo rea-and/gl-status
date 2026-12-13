@@ -7,8 +7,7 @@
 # config/grafana/private-checks.txt).
 #
 # The rules and the plan live in gl-kb (docs/14-observability.md). Keep this list in step with gl-routes:
-#   - one health check per prod app listed here: the HEALTH path of its grapes.conf on the address of its prod route
-#   - one page check for each app that has SEARCH=index (a health check cannot see a broken route or page)
+#   - one row per app people use, on the address of its page; never an admin tool, an API or a service
 # system-check.sh reports an app that is missing here.
 owner: rea-and
 repo: gl-status
@@ -17,40 +16,31 @@ assignees:
   - rea-and
 
 sites:
-  # --- health endpoints, one per prod app that people use ----------------------------------------
-  - name: Account
-    url: https://account.grapeslabs.net/healthz
+  # one row per app people use: the page they open. The icon is a blank pixel, so that no favicon is shown.
   - name: Boardy
-    url: https://boardy.grapeslabs.net/api/health
-  - name: Bootcamp
-    url: https://bootcamp.grapeslabs.net/healthz
-  - name: Frontpage
-    url: https://grapeslabs.net/healthz
-  - name: Help Center
-    url: https://helpcenter.grapeslabs.net/healthz
-  - name: Ignite
-    url: https://ignite.grapeslabs.net/api/health
-  - name: Keepsake
-    url: https://keepsake.grapeslabs.net/api/health
-  - name: Lantern
-    url: https://lantern.grapeslabs.net/healthz
-  - name: Privacy
-    url: https://grapeslabs.net/privacy/healthz
-  # --- landing pages of the apps people open in a browser (SEARCH=index) -------------------------
-  - name: Boardy site
     url: https://boardy.grapeslabs.net/
-  - name: Bootcamp site
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Bootcamp
     url: https://bootcamp.grapeslabs.net/
-  - name: Help Center site
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Help Center
     url: https://helpcenter.grapeslabs.net/
-  - name: Ignite site
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Ignite
     url: https://ignite.grapeslabs.net/
-  - name: Lantern site
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Keepsake
+    url: https://keepsake.grapeslabs.net/
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Lantern
     url: https://lantern.grapeslabs.net/
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
   - name: Home page
     url: https://grapeslabs.net/
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
   - name: Privacy policy page
     url: https://grapeslabs.net/privacy/
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
 
 status-website:
   cname: status.grapeslabs.net
