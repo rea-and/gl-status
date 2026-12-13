@@ -1,7 +1,7 @@
-url: https://lantern.grapeslabs.net/healthz
+url: https://lantern.grapeslabs.net/
 status: up
 code: 200
-responseTime: 557
-lastUpdated: 2026-12-13T07:57:35.036Z
+responseTime: 771
+lastUpdated: 2026-12-13T08:07:50.221Z
 startTime: 2026-12-12T03:30:47.738Z
 generator: Upptime <https://github.com/upptime/upptime>
