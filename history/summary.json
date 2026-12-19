@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 816,
     "timeDay": 881,
-    "timeWeek": 816,
+    "timeWeek": 837,
     "timeMonth": 816,
     "timeYear": 816,
     "dailyMinutesDown": {}
@@ -30,9 +30,27 @@
     "uptimeYear": "100.00%",
     "time": 813,
     "timeDay": 856,
-    "timeWeek": 813,
+    "timeWeek": 838,
     "timeMonth": 813,
     "timeYear": 813,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Heirloom",
+    "url": "https://heirloom.grapeslabs.net/",
+    "icon": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "slug": "heirloom",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
     "dailyMinutesDown": {}
   },
   {
@@ -48,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 655,
     "timeDay": 660,
-    "timeWeek": 655,
+    "timeWeek": 659,
     "timeMonth": 655,
     "timeYear": 655,
     "dailyMinutesDown": {}
@@ -66,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 798,
     "timeDay": 1007,
-    "timeWeek": 798,
+    "timeWeek": 819,
     "timeMonth": 798,
     "timeYear": 798,
     "dailyMinutesDown": {}
@@ -84,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 641,
     "timeDay": 678,
-    "timeWeek": 641,
+    "timeWeek": 647,
     "timeMonth": 641,
     "timeYear": 641,
     "dailyMinutesDown": {}
@@ -102,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 784,
     "timeDay": 852,
-    "timeWeek": 784,
+    "timeWeek": 800,
     "timeMonth": 784,
     "timeYear": 784,
     "dailyMinutesDown": {}
@@ -120,7 +138,7 @@
     "uptimeYear": "100.00%",
     "time": 828,
     "timeDay": 857,
-    "timeWeek": 828,
+    "timeWeek": 838,
     "timeMonth": 828,
     "timeYear": 828,
     "dailyMinutesDown": {}
@@ -138,7 +156,7 @@
     "uptimeYear": "100.00%",
     "time": 858,
     "timeDay": 1020,
-    "timeWeek": 858,
+    "timeWeek": 872,
     "timeMonth": 858,
     "timeYear": 858,
     "dailyMinutesDown": {}
