@@ -23,6 +23,9 @@ sites:
   - name: Bootcamp
     url: https://bootcamp.grapeslabs.net/
     icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  - name: Heirloom
+    url: https://heirloom.grapeslabs.net/
+    icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
   - name: Help Center
     url: https://helpcenter.grapeslabs.net/
     icon: "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
